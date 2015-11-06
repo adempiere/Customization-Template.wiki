@@ -1,0 +1,1 @@
+This template is intended for use with the ADempiere project.  Read about how to use it to customize ADempiere for particular implementations, please see the [Adempiere wiki](http://www.adempiere.com/Create_your_ADempiere_customization_environment).
